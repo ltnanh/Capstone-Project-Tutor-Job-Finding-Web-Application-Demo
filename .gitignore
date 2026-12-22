@@ -1,0 +1,24 @@
+# Node / React (Client)
+client/node_modules/
+client/dist/
+client/.vite/
+*.local
+
+# Java / Maven (Server)
+server/target/
+server/data/
+*.class
+*.jar
+*.war
+
+# Runtime uploaded test files (keep 3 sample files in server/uploads/)
+server/uploads/[0-9]*_*
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+.env
